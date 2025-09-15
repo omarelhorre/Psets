@@ -11,21 +11,20 @@ void printRow(int n)
 
 int main(void)
 {
-int n;
-    do {
-    n = get_int("please enter the number of rows :");
-} while(n < 1 || n > 9);
+    int n;
+    do
+    {
+        n = get_int("Height :");
+    }
+    while (n < 1 || n > 9);
 
     for (int i = 1; i <= n; i++)
     {
-        for (int k = 0; k < n-i ;k++) {
-        printf(" ");}
+        for (int k = 0; k < n - i; k++)
+        {
+            printf(" ");
+        }
         printRow(i);
         printf("\n");
     }
 }
-
-
-
-
-
