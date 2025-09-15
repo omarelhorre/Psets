@@ -19,11 +19,10 @@ int main(void)
         for (int i = 1; i <= n; i++)
         {
 
-               for (int j = n - 1; j > 0; j--)
-{
-        printf(".");}
+               for (int j = n - 1; j > 0; j--){
+        printf(".");
             printRow(i);
-            printf("\n");
+            printf("\n");}
         }
 
 }
