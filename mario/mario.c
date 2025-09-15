@@ -2,6 +2,9 @@
 #include <stdio.h>
 
 void printRow(int n){
+//for example in row 6 we need 6 dash
+//for example in row 5 we need 1 dot and 5 dashes
+//for example in row 4 we need 2 dots and 2 dashes
     for(int j = 0; j < n ; j++){
         printf("#");
     }
