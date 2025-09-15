@@ -11,9 +11,9 @@ void printRow(int n)
 
 int main(void)
 {
-
+int n;
     do {
-    int n = get_int("please enter the number of rows :");
+    n = get_int("please enter the number of rows :");
 } while(n < 1 || n > 9);
 
     for (int i = 1; i <= n; i++)
