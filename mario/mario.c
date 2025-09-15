@@ -25,7 +25,3 @@ int main(void)
 
 
 
-void printDots(int n){
-
-    for(int k = n-1 ; k>0 ; k--)
-}
