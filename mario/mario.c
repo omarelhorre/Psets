@@ -3,7 +3,6 @@
 
 void printRow(int n)
 {
-
     for (int j = 0; j < n; j++)
     {
         printf("#");
@@ -16,6 +15,8 @@ int main(void)
 
     for (int i = 1; i <= n; i++)
     {
+        for (int k = 0; k < n-i ;k++) {
+        printf(" ");}
         printRow(i);
         printf("\n");
     }
