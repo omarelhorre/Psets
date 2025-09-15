@@ -14,14 +14,14 @@ int main(void)
 {
     int n = get_int("please enter the number of rows :");
 
-    for (int j = n - 1; j < 0; j--)
+    for (int j = n - 1; j > 0; j--)
     {
-        printf(".");
-
+        printf(".");}
+        
         for (int i = 1; i <= n; i++)
         {
             printRow(i);
             printf("\n");
         }
-    }
+
 }
